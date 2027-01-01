@@ -22,3 +22,12 @@ solution for that problem:
   https://codeforces.com/contest/1790/submission/190778065
   https://codeforces.com/contest/1790/submission/190798479
 
+
+
+//////////////////////similar problems (same pattern):        suggested by ai in that chat (mentioned before) : https://chatgpt.com/c/6b37333e-3a6c-83ea-a78f-1136a111ca21
+  https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/description/
+  https://leetcode.com/problems/minimum-operations-to-make-array-equal-to-target/description/
+
+//////related but a different rule:
+  https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero/
+  https://codeforces.com/problemset/problem/448/C
