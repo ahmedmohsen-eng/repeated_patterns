@@ -1,19 +1,24 @@
-
-https://chatgpt.com/c/6b37333e-3a6c-83ea-a78f-1136a111ca21
-
-https://codeforces.com/group/Rilx5irOux/contest/711347/problem/E
-https://codeforces.com/group/Rilx5irOux/contest/711347/submission/387652381
+chat with ai to understand the pattern and solve similar problems:
+  https://chatgpt.com/c/6b37333e-3a6c-83ea-a78f-1136a111ca21
 
 
 
-https://codeforces.com/contest/1790/problem/D
-https://codeforces.com/blog/entry/111948
+first problem i met for it:
+  https://codeforces.com/group/Rilx5irOux/contest/711347/problem/E
+solution for that problem:
+  https://codeforces.com/group/Rilx5irOux/contest/711347/submission/387652381
+
+
+second problem i met for it:
+  https://codeforces.com/contest/1790/problem/D
+solution for that problem:
+  https://codeforces.com/blog/entry/111948
 
 
 
 
-
-https://chatgpt.com/c/6b3735e4-bd64-83e8-a39a-24e0d97843b5
-https://codeforces.com/contest/1790/submission/190778065
-https://codeforces.com/contest/1790/submission/190798479
+//other solutions for the second problems (maybe not related and may be same (idk, but i found them) ):
+  https://chatgpt.com/c/6b3735e4-bd64-83e8-a39a-24e0d97843b5
+  https://codeforces.com/contest/1790/submission/190778065
+  https://codeforces.com/contest/1790/submission/190798479
 
